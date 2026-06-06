@@ -1,0 +1,6 @@
+{
+  "name": "stock-tools",
+  "version": "0.1.0",
+  "description": "종목 매수 종합검토 딥 스킬 — 실적웹검증·섹터·경쟁사랭킹·DCF/선행PER·매수판단",
+  "author": { "name": "qkrwj" }
+}

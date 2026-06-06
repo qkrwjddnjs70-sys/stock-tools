@@ -1,0 +1,12 @@
+{
+  "name": "my-stock-tools",
+  "owner": { "name": "qkrwj" },
+  "plugins": [
+    {
+      "name": "stock-tools",
+      "displayName": "Stock Tools",
+      "source": "./stock-tools",
+      "description": "종목 매수 종합검토(딥) — 섹터·경쟁사랭킹·DCF/선행PER·매수판단. 한/미 자동판별"
+    }
+  ]
+}
